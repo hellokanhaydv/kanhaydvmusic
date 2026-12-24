@@ -189,6 +189,8 @@ This project is licensed under the <b>MIT License</b> — see <a href="https://g
 <h2>🤞 Updates and support</h2>
 
 - <a href="https://t.me/Kanha_Beats">Kanha Beats</a>
+- <a href="https://t.me/+0_T2nS0j4LA1YmY1">Support Group</a>
+- <a href="https://t.me/KanhaYdv">Source</a>
 - <a href="https://github.com/hellokanhaydv/kanhaydvmusic">GitHub Repository</a>
 
 <hr>
